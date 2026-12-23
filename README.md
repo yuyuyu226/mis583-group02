@@ -1,7 +1,7 @@
 # mis583-group02
 nsysu-mis583 Final presentation
 
-延伸自 GradMix 論文ㄋ，探索將預測不確定性納入樣本配對策略，是否能改善Class-Incremental Learning中的災難性遺忘問題。
+延伸自 GradMix 論文，探索將預測不確定性納入樣本配對策略，是否能改善Class-Incremental Learning中的災難性遺忘問題。
 
 研究動機
 在持續學習情境中，模型需要依序學習新類別，但學習新知識的過程可能使舊類別的辨識能力下降，形成災難性遺忘。當記憶緩衝區只能保留少量歷史樣本時，如何有效運用這些樣本便成為重要挑戰。
