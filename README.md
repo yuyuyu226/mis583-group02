@@ -17,3 +17,16 @@ GradMix 透過梯度相容度選擇適合進行 Mixup 的樣本對，減少混�
 
 實驗概述
 專案以 Split-MNIST 與 Seq-CIFAR100 為評估情境，比較 Experience Replay（ER）、ER + GradMix 與 ER + UA-GradMix，並分析不確定性權重、梯度評分正規化及 Dropout 設定對分類準確率、遺忘程度與訓練成本的影響。
+
+## Seq-CIFAR100 Experiments (v5)
+
+- `cifar100_ua_gradmix.py`: Mammoth model implementation for `UaGradMix` (Deterministic Entropy, batch-wise Min-Max alignment, and 10-epoch Warm-up).
+- `run_cifar100_v5.sh`: Shell script to reproduce ER baseline, Pure GradMix (v5), and UA-GradMix (v5) on `seq-cifar100` (seed 0, buffer size 500).
+
+### Usage
+```bash
+git clone [https://github.com/aimagelab/mammoth.git](https://github.com/aimagelab/mammoth.git)
+cp cifar100_ua_gradmix.py mammoth/models/ua_gradmix.py
+cd mammoth
+pip install -r requirements.txt open-clip-torch
+bash ../run_cifar100_v5.sh
